@@ -11,3 +11,4 @@ A FastAPI web service for simulating EPANET models using WNTR. Upload a `.inp` f
 ```bash
 uvicorn app:app --reload --host 0.0.0.0 --port 7860
 ```"# WNTR_ChatGPT_Rev1" 
+"# WNTR_ChatGPT_Rev2" 
